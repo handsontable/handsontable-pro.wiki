@@ -1,5 +1,4 @@
-> :bulb: Note that Handsontable always uses three-segment version numbers: `0.11.0`, `0.11.1`, `0.12.0`, etc.  
-For beta releases, we use `0.11.0-beta1`, `0.11.0-beta2`, etc.
+> :bulb: Note that Handsontable uses [Semantic Versioning](https://semver.org/) for each release since `2.0.0`.
 
 To release a new version of Handsontable Pro:
 
